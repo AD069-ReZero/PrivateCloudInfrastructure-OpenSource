@@ -1,0 +1,14 @@
+# Sensitive local notes / credentials (contains plaintext password)
+scripts.txt
+
+# Office temporary lock files
+~$*.docx
+~$*.xlsx
+
+# Playwright / browser artifacts
+.playwright-mcp/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
